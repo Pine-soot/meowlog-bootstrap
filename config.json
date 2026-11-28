@@ -1,4 +1,5 @@
 {
-  "apiBase": "https://meowlog-api.app.workbuddy.host",
-  "shareCode": "SJ4V7XW6HV"
+  "apiBase": "https://meowlog-api2.app.workbuddy.host",
+  "shareCode": "RSB4UMF2PB",
+  "note": "喵记服务端引导配置。换账号/换链接时只改 apiBase 与 shareCode 两项，老用户下次启动自动跟随，无需重装 APK。"
 }
