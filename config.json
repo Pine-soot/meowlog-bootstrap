@@ -1,5 +1,6 @@
 {
   "apiBase": "https://meowlog-api2.app.workbuddy.host",
   "shareCode": "RSB4UMF2PB",
-  "note": "喵记服务端引导配置。换账号/换链接时只改 apiBase 与 shareCode 两项，老用户下次启动自动跟随，无需重装 APK。"
+  "sig": "d25c4d2d820faab00248670e292c6d7f0148616d92ebd947af2a0e5a2e8e7eab",
+  "note": "喵记服务端引导配置。sig 为 HMAC-SHA256(key, `apiBase|shareCode`) hex，App 端 v1.8.13 起强校验；改 apiBase/shareCode 后必须重新计算 sig。"
 }
